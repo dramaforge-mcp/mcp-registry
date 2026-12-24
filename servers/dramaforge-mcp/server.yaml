@@ -1,0 +1,21 @@
+name: dramaforge-mcp
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - ai
+    - video
+    - short-drama
+    - storyboards
+    - writing
+    - remote
+about:
+  title: DramaForge MCP
+  description: AI short-drama production line: beat sheets, shot-by-shot storyboards, character locks, video prompts for Seedance, Kling, Veo, Runway and Sora, SRT subtitles and series plans
+  icon: https://getdramaforge.com/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.getdramaforge.com/mcp
